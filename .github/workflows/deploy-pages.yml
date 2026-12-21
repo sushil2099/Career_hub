@@ -1,4 +1,5 @@
-name: Deploy GitHub Pages
+
+name: Deploy CareerHub to GitHub Pages
 
 on:
   push:
@@ -12,46 +13,66 @@ permissions:
   id-token: write
 
 concurrency:
-  group: pages
+  group: github-pages
   cancel-in-progress: true
 
 jobs:
   build:
     runs-on: ubuntu-latest
+
     steps:
-      - name: Checkout
+      # 1. Checkout repository
+      - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Setup Node
+      # 2. Setup Node.js
+      - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
           node-version: 20
           cache: npm
 
-      - name: Configure Pages
+      # 3. Configure GitHub Pages
+      - name: Configure GitHub Pages
         id: pages
         uses: actions/configure-pages@v5
 
+      # 4. Install dependencies
       - name: Install dependencies
         run: npm ci
 
-      - name: Build static export
+      # 5. Build Next.js static website
+      - name: Build CareerHub
         run: npm run build
         env:
           NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}
 
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+      # 6. Verify static export
+      - name: Verify build output
+        run: |
+          if [ ! -f "./out/index.html" ]; then
+            echo "ERROR: out/index.html not found!"
+            echo "Check your Next.js static export configuration."
+            exit 1
+          fi
+          echo "Static export verified successfully."
+
+      # 7. Upload GitHub Pages artifact
+      - name: Upload Pages Artifact
+        uses: actions/upload-pages-artifact@v4
         with:
           path: ./out
 
   deploy:
+    runs-on: ubuntu-latest
+    needs: build
+
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
-    needs: build
+
     steps:
+      # 8. Deploy website
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
