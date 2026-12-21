@@ -1,0 +1,101 @@
+{
+  "name": "Full Name",
+  "band": "P3",
+  "totalExperienceYears": 10,
+  "collinsExperienceYears": 3,
+  "role": "Current Designation",
+  "summary": "Add a professional summary here.",
+  "contactItems": [
+    {
+      "id": "contact-1",
+      "label": "Phone",
+      "value": "Add later"
+    },
+    {
+      "id": "contact-2",
+      "label": "Email",
+      "value": "Add later"
+    },
+    {
+      "id": "contact-3",
+      "label": "Language",
+      "value": "Add later"
+    },
+    {
+      "id": "contact-4",
+      "label": "Date Of Birth",
+      "value": "Add later"
+    },
+    {
+      "id": "contact-5",
+      "label": "Nationality",
+      "value": "Add later"
+    }
+  ],
+  "topSkills": [
+    "Add later",
+    "Add later"
+  ],
+  "skillSections": [
+    {
+      "id": "section-1",
+      "title": "Programming",
+      "items": ["Add later"]
+    },
+    {
+      "id": "section-2",
+      "title": "Backend & Web",
+      "items": ["Add later"]
+    },
+    {
+      "id": "section-3",
+      "title": "DevOps, Cloud, DB & Containers",
+      "items": ["Add later"]
+    },
+    {
+      "id": "section-4",
+      "title": "IoT/IIoT, Analytics, Project & Requirement Management Tools",
+      "items": ["Add later"]
+    },
+    {
+      "id": "section-5",
+      "title": "Training & Mentorship",
+      "items": ["Add later"]
+    }
+  ],
+  "growthAreas": [
+    "Add later"
+  ],
+  "resumeSections": [
+    {
+      "id": "education",
+      "title": "EDUCATION",
+      "content": "Add later"
+    },
+    {
+      "id": "technical-skill",
+      "title": "TECHNICAL SKILL",
+      "content": "Add later"
+    },
+    {
+      "id": "current-work-experience",
+      "title": "CURRENT WORK EXPERIENCE",
+      "content": "Add later"
+    },
+    {
+      "id": "certification-courses-awards-accomplishments",
+      "title": "CERTIFICATION, AWARDS & ACCOMPLISHMENTS",
+      "content": "Add later\n\nAwards & Accomplishments -\nAdd later"
+    },
+    {
+      "id": "previous-work-experience",
+      "title": "PREVIOUS WORK EXPERIENCE",
+      "content": "Add later"
+    },
+    {
+      "id": "personal-details",
+      "title": "PERSONAL DETAILS",
+      "content": "Name - Add later\nCurrent Address - Add later\nPermanent Address - Add later\nHobbies - Add later\nInterest - Add later\nPlace - Add later\nSignature - Add later"
+    }
+  ]
+}

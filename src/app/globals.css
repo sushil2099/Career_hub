@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --background: #050806;
+  --foreground: #f3fff3;
+  --muted-foreground: #9ab69b;
+  --sidebar: rgba(6, 10, 7, 0.88);
+  --sidebar-foreground: #edffef;
+  --sidebar-active: rgba(122, 255, 108, 0.12);
+  --panel: rgba(11, 16, 12, 0.78);
+  --panel-strong: rgba(20, 31, 22, 0.95);
+  --profile-paper: rgba(10, 15, 11, 0.95);
+  --profile-muted: rgba(17, 26, 18, 0.98);
+  --profile-foreground: #f4fff4;
+  --profile-soft: #d2f4d0;
+  --accent: #8cff67;
+  --accent-strong: #53ff86;
+  --accent-foreground: #041006;
+  --border: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(129, 255, 116, 0.32);
+  --card-shadow: 0 24px 80px rgba(0, 0, 0, 0.46);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  position: relative;
+  background:
+    radial-gradient(circle at 18% 16%, rgba(133, 255, 116, 0.16), transparent 22%),
+    radial-gradient(circle at 82% 10%, rgba(83, 255, 134, 0.12), transparent 20%),
+    radial-gradient(circle at 50% 100%, rgba(112, 255, 128, 0.08), transparent 30%),
+    linear-gradient(180deg, #071009 0%, #050806 45%, #040604 100%);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(115deg, transparent 0%, rgba(122, 255, 108, 0.055) 32%, transparent 48%),
+    repeating-linear-gradient(90deg, rgba(140, 255, 103, 0.035) 0 1px, transparent 1px 120px),
+    repeating-linear-gradient(180deg, rgba(140, 255, 103, 0.028) 0 1px, transparent 1px 96px);
+  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.45));
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 25% 28%, rgba(102, 255, 121, 0.08), transparent 18%),
+    radial-gradient(circle at 76% 18%, rgba(102, 255, 121, 0.06), transparent 16%),
+    radial-gradient(circle at 50% 78%, rgba(102, 255, 121, 0.05), transparent 22%);
+  filter: blur(18px);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(123, 255, 109, 0.28);
+  color: #021004;
+}
