@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/E40070575/AI_Learning/Career_Hub/src/components/providers/theme-provider.tsx"],"sourcesContent":["\"use client\";\n\nimport * as React from \"react\";\nimport { ThemeProvider as NextThemesProvider } from \"next-themes\";\n\nexport function ThemeProvider({ children }: { children: React.ReactNode }) {\n  return (\n    <NextThemesProvider attribute=\"class\" defaultTheme=\"system\" enableSystem disableTransitionOnChange>\n      {children}\n    </NextThemesProvider>\n  );\n}\n"],"names":["ThemeProvider","children","attribute","defaultTheme","enableSystem","disableTransitionOnChange"],"mappings":";;;;;AAGA;AAHA;;;AAKO,SAASA,cAAc,EAAEC,QAAQ,EAAiC;IACvE,qBACE,8OAAC,iKAAkB;QAACC,WAAU;QAAQC,cAAa;QAASC,YAAY;QAACC,yBAAyB;kBAC/FJ;;;;;;AAGP"}}]
+}

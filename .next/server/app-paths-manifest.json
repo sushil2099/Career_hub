@@ -1,0 +1,14 @@
+{
+  "/(workspace)/[slug]/page": "app/(workspace)/[slug]/page.js",
+  "/(workspace)/achievements/page": "app/(workspace)/achievements/page.js",
+  "/(workspace)/dashboard/page": "app/(workspace)/dashboard/page.js",
+  "/(workspace)/my-learning/page": "app/(workspace)/my-learning/page.js",
+  "/(workspace)/new/page": "app/(workspace)/new/page.js",
+  "/(workspace)/profile/page": "app/(workspace)/profile/page.js",
+  "/(workspace)/search/page": "app/(workspace)/search/page.js",
+  "/(workspace)/settings/page": "app/(workspace)/settings/page.js",
+  "/(workspace)/yearly-goals/page": "app/(workspace)/yearly-goals/page.js",
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/page": "app/page.js"
+}

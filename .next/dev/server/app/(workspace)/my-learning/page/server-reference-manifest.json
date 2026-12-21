@@ -1,0 +1,15 @@
+{
+  "node": {
+    "407d2430bcea9920aefcd9092bd9c3aa24040621ab": {
+      "workers": {
+        "app/(workspace)/my-learning/page": {
+          "moduleId": "[project]/.next-internal/server/app/(workspace)/my-learning/page/actions.mjs { ACTIONS_MODULE0 => \"[project]/src/app/(workspace)/my-learning/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "exportedName": "createLearningAction",
+      "filename": "src/app/(workspace)/my-learning/actions.ts"
+    }
+  },
+  "edge": {}
+}

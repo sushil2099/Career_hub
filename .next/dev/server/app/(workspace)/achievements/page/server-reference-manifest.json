@@ -1,0 +1,15 @@
+{
+  "node": {
+    "4021f5ff7f6d0ab8bbdf2b49ecc704683c3b9d5ec8": {
+      "workers": {
+        "app/(workspace)/achievements/page": {
+          "moduleId": "[project]/.next-internal/server/app/(workspace)/achievements/page/actions.mjs { ACTIONS_MODULE0 => \"[project]/src/app/(workspace)/achievements/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "exportedName": "createAchievementAction",
+      "filename": "src/app/(workspace)/achievements/actions.ts"
+    }
+  },
+  "edge": {}
+}

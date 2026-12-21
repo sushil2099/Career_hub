@@ -1,0 +1,15 @@
+{
+  "node": {
+    "402b161f45d0a1e2f8428d9d17e756f15746bb2834": {
+      "workers": {
+        "app/(workspace)/new/page": {
+          "moduleId": "[project]/.next-internal/server/app/(workspace)/new/page/actions.mjs { ACTIONS_MODULE0 => \"[project]/src/app/(workspace)/new/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "exportedName": "createWorkspaceRecordAction",
+      "filename": "src/app/(workspace)/new/actions.ts"
+    }
+  },
+  "edge": {}
+}

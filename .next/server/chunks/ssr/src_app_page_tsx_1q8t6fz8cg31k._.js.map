@@ -1,0 +1,9 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../src/app/page.tsx"],"sourcesContent":["import DashboardPage from \"@/app/(workspace)/dashboard/page\";\nimport WorkspaceLayout from \"@/app/(workspace)/layout\";\n\nexport default function HomePage() {\n  return (\n    <WorkspaceLayout>\n      <DashboardPage />\n    </WorkspaceLayout>\n  );\n}\n"],"names":["HomePage"],"mappings":"gBAAA,EAAA,EAAA,CAAA,CAAA,OACA,EAAA,EAAA,CAAA,CAAA,uBAEe,SAASA,EACtB,MACE,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,OAAe,CAAA,UACd,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,OAAa,CAAA,CAAA,IAGpB"}},
+    {"offset": {"line": 0, "column": 173}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 180}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 208}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

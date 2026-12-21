@@ -1,0 +1,25 @@
+{
+  "node": {
+    "4095dfa4ab3372cbdad7a6858f21d37b480978263d": {
+      "workers": {
+        "app/(workspace)/yearly-goals/page": {
+          "moduleId": "[project]/.next-internal/server/app/(workspace)/yearly-goals/page/actions.mjs { ACTIONS_MODULE0 => \"[project]/src/app/(workspace)/yearly-goals/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "exportedName": "createGoalAction",
+      "filename": "src/app/(workspace)/yearly-goals/actions.ts"
+    },
+    "40c23d890e4f95660d78ec0ed6f5f1885910cc9e01": {
+      "workers": {
+        "app/(workspace)/yearly-goals/page": {
+          "moduleId": "[project]/.next-internal/server/app/(workspace)/yearly-goals/page/actions.mjs { ACTIONS_MODULE0 => \"[project]/src/app/(workspace)/yearly-goals/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "exportedName": "addGoalTaskAction",
+      "filename": "src/app/(workspace)/yearly-goals/actions.ts"
+    }
+  },
+  "edge": {}
+}

@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 52}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 84}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 100}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 158}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 169}, "map": {"version":3,"sources":["../../../../src/lib/settings.ts"],"sourcesContent":["import { z } from \"zod\";\n\nimport { readJsonFile, writeJsonFile } from \"@/lib/storage\";\nimport type { SettingsData } from \"@/lib/types\";\n\nconst settingsSchema = z.object({\n  password: z.string().min(4),\n  githubLink: z.string(),\n  companies: z.array(z.string().min(1)),\n});\n\nconst defaultSettings: SettingsData = {\n  password: \"careerhub123\",\n  githubLink: \"\",\n  companies: [\"Collins Aerospace\"],\n};\n\nexport async function getSettings() {\n  const settings = await readJsonFile<SettingsData>(\"settings.json\", defaultSettings);\n  return settingsSchema.parse(settings);\n}\n\nexport async function saveSettings(input: SettingsData) {\n  const settings = settingsSchema.parse(input);\n  await writeJsonFile(\"settings.json\", settings);\n  return settings;\n}\n\nexport function parseLineList(value: string) {\n  return value\n    .split(/\\r?\\n/)\n    .map((item) => item.trim())\n    .filter(Boolean);\n}\n"],"names":["settingsSchema","object","password","string","min","githubLink","companies","array","defaultSettings","getSettings","settings","parse","saveSettings","input","writeJsonFile","parseLineList","value","split","map","item","trim","filter","Boolean"],"mappings":"AAAA,IAAA,EAAA,EAAA,CAAA,CAAA,MAAA,EAAA,EAAA,CAAA,CAAA,OAAA,EAAA,EAAA,CAAA,CAAA,OAEA,EAAA,EAAA,CAAA,CAAA,MAGA,IAAMA,EAAiB,EAAA,CAAC,CAACC,MAAM,CAAC,CAC9BC,SAAU,EAAA,CAAC,CAACC,MAAM,GAAGC,GAAG,CAAC,GACzBC,WAAY,EAAA,CAAC,CAACF,MAAM,GACpBG,UAAW,EAAA,CAAC,CAACC,KAAK,CAAC,EAAA,CAAC,CAACJ,MAAM,GAAGC,GAAG,CAAC,GACpC,GAEMI,EAAgC,CACpCN,SAAU,eACVG,WAAY,GACZC,UAAW,CAAC,oBAAoB,AAClC,aAEO,eAAeG,EACpB,IAAMC,EAAW,MAAM,CAAA,EAAA,EAAA,CAAY,EAAe,gBAAiBF,GACnE,OAAOR,EAAeW,KAAK,CAACD,EAC9B"}},
+    {"offset": {"line": 0, "column": 499}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 511}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 577}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

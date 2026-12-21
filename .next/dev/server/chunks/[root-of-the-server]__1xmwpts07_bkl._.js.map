@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/E40070575/AI_Learning/Career_Hub/src/app/api/profile-photo/route.ts"],"sourcesContent":["import { readFile } from \"node:fs/promises\";\nimport path from \"node:path\";\n\nexport async function GET() {\n  const photoPath = path.join(process.cwd(), \"docs\", \"RTX-Headshort-Profile-pic.jpg\");\n  const imageBuffer = await readFile(photoPath);\n\n  return new Response(imageBuffer, {\n    headers: {\n      \"Content-Type\": \"image/jpeg\",\n      \"Cache-Control\": \"no-store\",\n    },\n  });\n}\n"],"names":["GET","photoPath","join","process","cwd","imageBuffer","Response","headers"],"mappings":";;;;AAAA;AACA;;;AAEO,eAAeA;IACpB,MAAMC,YAAY,4HAAI,CAACC,IAAI,CAACC,QAAQC,GAAG,IAAI,QAAQ;IACnD,MAAMC,cAAc,MAAM,IAAA,iJAAQ,EAACJ;IAEnC,OAAO,IAAIK,SAASD,aAAa;QAC/BE,SAAS;YACP,gBAAgB;YAChB,iBAAiB;QACnB;IACF;AACF"}}]
+}

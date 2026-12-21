@@ -1,0 +1,14 @@
+{
+  "/(workspace)/[slug]/page": "/[slug]",
+  "/(workspace)/achievements/page": "/achievements",
+  "/(workspace)/dashboard/page": "/dashboard",
+  "/(workspace)/my-learning/page": "/my-learning",
+  "/(workspace)/new/page": "/new",
+  "/(workspace)/profile/page": "/profile",
+  "/(workspace)/search/page": "/search",
+  "/(workspace)/settings/page": "/settings",
+  "/(workspace)/yearly-goals/page": "/yearly-goals",
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/page": "/"
+}

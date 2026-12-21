@@ -1,0 +1,36 @@
+{
+  "node": {
+    "606828da95bac3050b7565537d3ff3ddf5871b8dbe": {
+      "workers": {
+        "app/(workspace)/settings/page": {
+          "moduleId": "[project]/.next-internal/server/app/(workspace)/settings/page/actions.mjs { ACTIONS_MODULE0 => \"[project]/src/app/(workspace)/settings/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "filename": "src/app/(workspace)/settings/actions.ts",
+      "exportedName": "unlockSettingsAction"
+    },
+    "60e2e9df2e21e60befaddd0544d93eba9405049634": {
+      "workers": {
+        "app/(workspace)/settings/page": {
+          "moduleId": "[project]/.next-internal/server/app/(workspace)/settings/page/actions.mjs { ACTIONS_MODULE0 => \"[project]/src/app/(workspace)/settings/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "filename": "src/app/(workspace)/settings/actions.ts",
+      "exportedName": "saveProfileSettingsAction"
+    },
+    "60e5a733a9b4b48d4fe9df32497e23e8c1c2811d94": {
+      "workers": {
+        "app/(workspace)/settings/page": {
+          "moduleId": "[project]/.next-internal/server/app/(workspace)/settings/page/actions.mjs { ACTIONS_MODULE0 => \"[project]/src/app/(workspace)/settings/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "filename": "src/app/(workspace)/settings/actions.ts",
+      "exportedName": "saveAppSettingsAction"
+    }
+  },
+  "edge": {},
+  "encryptionKey": "Sf+yMVNjvZEId/dbwvjMpGDbB5pAgBuMmIT1yK44ZcA="
+}

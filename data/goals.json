@@ -1,0 +1,34 @@
+[
+  {
+    "id": "f8608e9f-32a2-4bb2-8ec1-4e5aecb53bdc",
+    "title": "asdda",
+    "company": "Bosch (India) Pvt Ltd",
+    "description": "adas",
+    "tasks": [
+      {
+        "id": "2ea33411-665b-4505-896d-776865ada6c9",
+        "title": "sda",
+        "progress": 25
+      },
+      {
+        "id": "5d278a7a-ff74-45d4-89ff-066942c24ef9",
+        "title": "sfdsf",
+        "progress": 50
+      },
+      {
+        "id": "69998d97-53cc-4e63-ba28-05c4b71219b0",
+        "title": "asada",
+        "progress": 25
+      }
+    ],
+    "createdAt": "2026-12-19T16:56:57.758Z"
+  },
+  {
+    "id": "5295571f-86d2-43ca-9a91-ec4c756af5ed",
+    "title": "sdad",
+    "company": "Bosch (India) Pvt Ltd",
+    "description": "adsa",
+    "tasks": [],
+    "createdAt": "2026-12-19T16:56:37.803Z"
+  }
+]
